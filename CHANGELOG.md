@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.6.0](https://github.com/OneSignal/react-onesignal/compare/3.5.6...3.6.0) (2026-12-02)
+
+### Features
+
+* add support for Identity Verification ([c52b4e0](https://github.com/OneSignal/react-onesignal/commit/c52b4e054d512ad4e95e28b5072d11d0c2295111)), references [OneSignal/web-shim-codegen#145](https://github.com/OneSignal/web-shim-codegen/issues/145) [OneSignal/web-shim-codegen#145](https://github.com/OneSignal/web-shim-codegen/issues/145) [OneSignal/web-shim-codegen#147](https://github.com/OneSignal/web-shim-codegen/issues/147) [OneSignal/web-shim-codegen#145](https://github.com/OneSignal/web-shim-codegen/issues/145)
+
 ## [3.5.6](https://github.com/OneSignal/react-onesignal/compare/3.5.5...3.5.6) (2026-06-25)
 
 ### Build System
