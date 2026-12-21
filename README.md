@@ -19,7 +19,7 @@
 - 🏠 [Homepage](https://github.com/OneSignal/react-onesignal#readme)
 - 🖤 [npm](https://www.npmjs.com/package/react-onesignal)
 
-OneSignal is the world's leader for Mobile Push Notifications, Web Push, and In-App Messaging. It is trusted by 2 million+ developers to send 12 billion Push Notifications per day.
+OneSignal is a customer engagement platform for email, push, SMS, and in-app messages. Use it to let your site's visitors subscribe to web push notifications.
 
 You can find more information on OneSignal [here](https://onesignal.com/).
 
