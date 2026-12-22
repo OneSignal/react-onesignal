@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.6.1](https://github.com/OneSignal/react-onesignal/compare/3.6.0...3.6.1) (2026-12-22)
+
+### Documentation
+
+* lead the OneSignal intro with email (DE-710) ([#212](https://github.com/OneSignal/react-onesignal/issues/212)) ([4bcca5c](https://github.com/OneSignal/react-onesignal/commit/4bcca5cc1912c06a8a494d02b0a14a308f07ca8f))
+
 ## [3.6.0](https://github.com/OneSignal/react-onesignal/compare/3.5.6...3.6.0) (2026-12-02)
 
 ### Features
