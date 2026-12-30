@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.6.2](https://github.com/OneSignal/react-onesignal/compare/3.6.1...3.6.2) (2026-12-30)
+
+### Build System
+
+* bump vite-plus to 1.12.0 and Bun to 1.5.0 ([be44cdb](https://github.com/OneSignal/react-onesignal/commit/be44cdb19223d4842872aca513fa8e084389187c))
+* remove the Node version range ([8bdca95](https://github.com/OneSignal/react-onesignal/commit/8bdca95696667950f1c70e5d3b871069642601bb))
+
 ## [3.6.1](https://github.com/OneSignal/react-onesignal/compare/3.6.0...3.6.1) (2026-12-22)
 
 ### Documentation
