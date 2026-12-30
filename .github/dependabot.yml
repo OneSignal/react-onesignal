@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: 'npm'
+    directories:
+      - '/'
+      - '/example'
+    schedule:
+      interval: 'weekly'
+    open-pull-requests-limit: 0
+    # This repo is generated from web-shim-codegen, so the next sync overwrites
+    # dependency updates made here. Dependabot alerts are not affected.
+    ignore:
+      - dependency-name: '*'
