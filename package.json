@@ -29,9 +29,6 @@
       "require": "./dist/index.cjs"
     }
   },
-  "engines": {
-    "node": ">=18"
-  },
   "scripts": {
     "lint": "vp lint",
     "test": "vp test",
